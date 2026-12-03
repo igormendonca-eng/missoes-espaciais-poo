@@ -11,7 +11,7 @@ add_library(missoes
     src/sonda.cpp
     src/rover.cpp
     src/satelite.cpp
-    src/acervo_missoes.cpp
+    src/erros.cpp
 )
 
 target_include_directories(missoes PUBLIC include)
