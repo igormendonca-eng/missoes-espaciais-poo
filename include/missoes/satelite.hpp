@@ -1,13 +1,14 @@
 #ifndef MISSOES_SATELITE_HPP
 #define MISSOES_SATELITE_HPP
 
+#include "missoes/contador_instancias.hpp"
 #include "missoes/missao.hpp"
 
 #include <string>
 
 namespace missoes {
 
-class Satelite final : public Missao {
+class Satelite final : public Missao, public ContadorInstancias<Satelite> {
 public:
     Satelite(std::string nome, int duracao_dias, double altitude_km);
 

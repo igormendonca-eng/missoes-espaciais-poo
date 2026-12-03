@@ -38,6 +38,12 @@ static_assert(std::is_base_of_v<std::vector<std::unique_ptr<missoes::Missao>>,
 static_assert(!std::is_convertible_v<missoes::AcervoMissoes*,
                                      std::vector<std::unique_ptr<missoes::Missao>>*>,
               "A heranca do contêiner deve ser privada");
+static_assert(std::is_base_of_v<missoes::ContadorInstancias<missoes::Rover>,
+                               missoes::Rover>,
+              "Rover deve usar seu proprio contador CRTP");
+static_assert(std::is_base_of_v<missoes::ContadorInstancias<missoes::Satelite>,
+                               missoes::Satelite>,
+              "Satelite deve usar seu proprio contador CRTP");
 
 #endif
 
